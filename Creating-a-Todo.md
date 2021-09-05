@@ -1,0 +1,1 @@
+To create a todo, enter a todo name in the input at the top and press "+". If you want to add a due date, then you have to edit the Todo. I detailed that more in the "Editing Todos" page.
